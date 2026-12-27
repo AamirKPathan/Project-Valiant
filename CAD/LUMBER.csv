@@ -1,7 +1,7 @@
-Quantity, Part Name, Material, Dimensions
-1, 01 - Desktop, 3/4in Plywood, 94.5"*39.375"*0.75"
-2, Long Rail, 2x4, 94.5"*3.5"*1.5"
-2, Short Rail, 2x4, 36.375"*3.5"*1.5"
-3, Support Beams, 2x4, 36.375"*3.5"*1.5"
-6, 4 - Legs, 4x4, 25.75"*3.5"*3.5"
-1, 7 - Middle Support Truss, 4x4, 29.375"*3.5"*3.5"
+Quantity, Part Name, Material, Dimensions, Major Part
+1, 01 - Desktop, 3/4in Plywood, 94.5"*39.375"*0.75", 01 - Table
+2, Long Rail, 2x4, 94.5"*3.5"*1.5", 01 - Table
+2, Short Rail, 2x4, 36.375"*3.5"*1.5", 01 - Table
+3, Support Beams, 2x4, 36.375"*3.5"*1.5", 01 - Table
+6, 4 - Legs, 4x4, 25.75"*3.5"*3.5", 01 - Table
+1, 7 - Middle Support Truss, 4x4, 29.375"*3.5"*3.5", 01 - Table
