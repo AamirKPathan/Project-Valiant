@@ -69,3 +69,44 @@ The Main Desk subsystem is fully complete. Its CAD assembly, steel bracket desig
 ## Next Steps
 
 - Begin designing the PROJECT VALIANT ammunition rack.
+
+# PROJECT VALIANT – Ammunition Rack Design Development
+
+**Date:** December 27, 2026  
+**Time Spent:** 3 hours 18 minutes  
+**Subsystem:** Ammunition Rack  
+**Status:** Design Development and Concept Revision
+
+## Work Completed
+
+Worked on developing the ammunition storage system for PROJECT VALIANT, exploring different construction methods and evaluating their practicality, material requirements, and overall design.
+
+Initially explored a box-based storage design using plywood. The concept involved creating four individual removable modules, each capable of holding six 2 L bottles, for a total capacity of 24 bottles. Considered using interlocking, slot-together plywood panels to simplify assembly and reduce the need for additional fasteners.
+
+Established preliminary bottle dimensions for the design, including an approximate 4.5-inch maximum bottle diameter, a 13-inch bottle length, and a 4.75-inch slot width to provide clearance. Also considered the material requirements and estimated that approximately two sheets of ½-inch plywood would be needed for the box-based design.
+
+After evaluating the box concept, reconsidered the original storage arrangement and decided to return to the dowel-based support design.
+
+The revised direction focuses on using parallel support rods beneath horizontally positioned bottles rather than enclosing each bottle in an individual plywood compartment. This approach better aligns with the original modular rack concept and allows bottles to be accessed and replaced without requiring individual storage boxes.
+
+## Design Decisions
+
+- Maintain a total capacity of 24 bottles.
+- Arrange bottles in four rows of six.
+- Store bottles horizontally with caps facing the gunner.
+- Return to the parallel dowel/rod support concept.
+- Avoid unnecessary enclosed plywood compartments.
+- Continue prioritizing modularity, accessibility, and low-cost construction.
+
+## Outcome
+
+Explored and compared two different ammunition rack construction approaches: modular plywood boxes and the original dowel-based support system.
+
+Ultimately returned to the dowel-based design after reconsidering the practicality and simplicity of the original concept. The ammunition rack design remains in development.
+
+## Next Steps
+
+- Finalize the dowel or rod dimensions and spacing.
+- Complete the ammunition rack CAD model.
+- Determine the required lumber and hardware.
+- Prepare fabrication drawings and a bill of materials.
