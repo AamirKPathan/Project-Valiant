@@ -70,43 +70,64 @@ The Main Desk subsystem is fully complete. Its CAD assembly, steel bracket desig
 
 - Begin designing the PROJECT VALIANT ammunition rack.
 
-# PROJECT VALIANT – Ammunition Rack Design Development
+# PROJECT VALIANT – Ammunition Rack Design
 
 **Date:** December 27, 2026  
 **Time Spent:** 3 hours 18 minutes  
 **Subsystem:** Ammunition Rack  
-**Status:** Design Development and Concept Revision
+**Status:** Design Complete
 
 ## Work Completed
 
-Worked on developing the ammunition storage system for PROJECT VALIANT, exploring different construction methods and evaluating their practicality, material requirements, and overall design.
+Designed and finalized the ammunition storage system for PROJECT VALIANT, exploring different construction methods before settling on the final design.
 
-Initially explored a box-based storage design using plywood. The concept involved creating four individual removable modules, each capable of holding six 2 L bottles, for a total capacity of 24 bottles. Considered using interlocking, slot-together plywood panels to simplify assembly and reduce the need for additional fasteners.
+Initially explored a box-based storage concept using ½-inch plywood. This involved considering four removable modules, each holding six horizontally positioned 2 L bottles, with slot-together panels to simplify assembly and reduce hardware requirements.
 
-Established preliminary bottle dimensions for the design, including an approximate 4.5-inch maximum bottle diameter, a 13-inch bottle length, and a 4.75-inch slot width to provide clearance. Also considered the material requirements and estimated that approximately two sheets of ½-inch plywood would be needed for the box-based design.
+Established preliminary bottle dimensions, including an approximate 4.5-inch maximum diameter, 13-inch length, and 4.75-inch slot width. Considered material requirements and estimated the plywood needed for the box-based approach.
 
-After evaluating the box concept, reconsidered the original storage arrangement and decided to return to the dowel-based support design.
+After evaluating the practicality of the box concept, decided to return to the original dowel-based support design. This approach offered a simpler and more accessible way to store and retrieve bottles without requiring individual enclosed compartments.
 
-The revised direction focuses on using parallel support rods beneath horizontally positioned bottles rather than enclosing each bottle in an individual plywood compartment. This approach better aligns with the original modular rack concept and allows bottles to be accessed and replaced without requiring individual storage boxes.
+Finalized the ammunition rack around the dowel-based support arrangement, with parallel supports beneath horizontally stored bottles.
 
-## Design Decisions
+## Final Design Specifications
 
-- Maintain a total capacity of 24 bottles.
-- Arrange bottles in four rows of six.
-- Store bottles horizontally with caps facing the gunner.
-- Return to the parallel dowel/rod support concept.
-- Avoid unnecessary enclosed plywood compartments.
-- Continue prioritizing modularity, accessibility, and low-cost construction.
+- Total capacity: 24 bottles.
+- Arrangement: 4 rows of 6 bottles.
+- Bottle type: 2 L soda bottles.
+- Bottle orientation: Horizontal, with caps facing the gunner.
+- Support system: Parallel dowel-based supports.
+- Preliminary bottle diameter: 4.5 inches.
+- Bottle slot spacing reference: 4.75 inches.
+- Construction: Modular rack design.
+- Finish: Matte black.
 
 ## Outcome
 
-Explored and compared two different ammunition rack construction approaches: modular plywood boxes and the original dowel-based support system.
+Completed the ammunition rack design after evaluating and comparing multiple construction approaches. The final dowel-based concept was selected and finalized, completing the CAD design phase of the ammunition rack subsystem.
 
-Ultimately returned to the dowel-based design after reconsidering the practicality and simplicity of the original concept. The ammunition rack design remains in development.
+The ammunition rack is now design-complete and ready for the fabrication phase.
+
+# PROJECT VALIANT – Control Keybind Documentation
+
+**Date:** December 30, 2026  
+**Time Spent:** 12 minutes  
+**Subsystem:** Driver Station / Central Control System  
+**Status:** Keybind Recording
+
+## Work Completed
+
+Began documenting the keyboard bindings required for PROJECT VALIANT's custom multi-crew control system.
+
+Established the process for mapping physical controls across the Driver, Loader, Gunner, and Commander stations to keyboard inputs in War Thunder.
+
+The recorded bindings will be used to determine the required inputs, controller logic, and simultaneous keypress handling for the central RP2040 microcontroller.
+
+## Outcome
+
+Established the initial keybind documentation workflow in preparation for designing and programming the centralized control system.
 
 ## Next Steps
 
-- Finalize the dowel or rod dimensions and spacing.
-- Complete the ammunition rack CAD model.
-- Determine the required lumber and hardware.
-- Prepare fabrication drawings and a bill of materials.
+- Complete recording the keybinds for all four stations.
+- Organize bindings by crew position.
+- Develop the central controller input architecture.
