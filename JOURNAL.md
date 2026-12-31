@@ -131,3 +131,25 @@ Established the initial keybind documentation workflow in preparation for design
 - Complete recording the keybinds for all four stations.
 - Organize bindings by crew position.
 - Develop the central controller input architecture.
+
+# PROJECT VALIANT – Steering PCB Design
+
+**Date:** December 30, 2026  
+**Time Spent:** 43 minutes  
+**Subsystem:** Driver Station – Steering Electronics
+
+### Work Completed
+- Completed the steering PCB design in KiCad.
+- Designed the circuit around two SPDT microswitches for left and right steering inputs.
+- Selected the XKB DM1-16UP-1 vertical hook-lever microswitch.
+- Used the existing KiCad footprint `Button_Switch_THT:SW_XKB_DM1-16UP-1`.
+- Configured the three-pin JST-XH connector for ground, left signal and right signal.
+- Completed component placement and PCB routing.
+- Exported Gerber and drill files for PCB fabrication.
+
+### Outcome
+The steering PCB design and manufacturing file export are complete. The board is intended to connect both steering pedal switches to the central RP2040 controller, allowing independent left and right steering inputs.
+
+### Next Steps
+- Begin mechanical CAD for the steering pedal assembly.
+- Design the throttle mechanism and its associated PCB.
