@@ -1,0 +1,3 @@
+Reference,Quantity,Component,Manufacturer,MPN,Footprint,Description,Notes
+SW1 SW2,2,SPDT Microswitch - Vertical Hook Lever,XKB Connectivity,DM1-16UP-1,Button_Switch_THT:SW_XKB_DM1-16UP-1,Left and right steering inputs,Verify datasheet pin numbering before ordering
+J1,1,3-Pin JST-XH Vertical Header,JST,B3B-XH-A,Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,Steering PCB connection,2.50 mm pitch; confirm mating connector separately
