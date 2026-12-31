@@ -2,10 +2,10 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "2d312b06-d586-43e7-bb8a-44444935287d")
+	(uuid "667c4fe2-2cef-4bae-90d3-ba855bc2acad")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector:Conn_01x03_Socket"
+		(symbol "Connector_Generic:Conn_01x03"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -25,7 +25,7 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x03_Socket"
+			(property "Value" "Conn_01x03"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -57,21 +57,11 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x03, script generated"
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -100,11 +90,21 @@
 					)
 				)
 			)
-			(symbol "Conn_01x03_Socket_1_1"
-				(polyline
-					(pts
-						(xy -1.27 2.54) (xy -0.508 2.54)
+			(symbol "Conn_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
 					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -113,10 +113,9 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -0.508 0)
-					)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -125,46 +124,9 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy -1.27 -2.54) (xy -0.508 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 2.032)
-					(mid -0.5058 2.54)
-					(end 0 3.048)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -0.508)
-					(mid -0.5058 0)
-					(end 0 0.508)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -3.048)
-					(mid -0.5058 -2.54)
-					(end 0 -2.032)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -422,104 +384,132 @@
 		)
 	)
 	(junction
-		(at 101.6 99.06)
+		(at 86.36 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "578e2723-802e-448b-b16e-b2a2b48f6f19")
+		(uuid "5aee8645-eae7-47e1-9213-9808f30d62eb")
+	)
+	(no_connect
+		(at 74.93 96.52)
+		(uuid "23103431-0cfb-4f54-8fa8-d9876b2ad330")
+	)
+	(no_connect
+		(at 102.87 99.06)
+		(uuid "9703b47b-c5c4-45b1-9f2f-bc4390c085e8")
 	)
 	(wire
 		(pts
-			(xy 83.82 99.06) (xy 101.6 99.06)
+			(xy 57.15 88.9) (xy 86.36 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0ac95fef-3ceb-4c59-a270-8b7297733898")
+		(uuid "0c5d26ad-0095-4887-9e7d-608650b97f10")
 	)
 	(wire
 		(pts
-			(xy 93.98 111.76) (xy 104.14 111.76)
+			(xy 113.03 96.52) (xy 113.03 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0fed821f-454c-4413-b87a-6118c2a9ea95")
+		(uuid "569a4a0b-dad1-4383-a480-506bac7f3394")
 	)
 	(wire
 		(pts
-			(xy 101.6 109.22) (xy 101.6 99.06)
+			(xy 57.15 99.06) (xy 57.15 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "388f08b1-e698-47bf-91a6-ed72ada800cb")
+		(uuid "6041d586-987e-4326-a971-ecf8f3a50fb9")
 	)
 	(wire
 		(pts
-			(xy 104.14 111.76) (xy 104.14 99.06)
+			(xy 113.03 92.71) (xy 86.36 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4dd8dc48-2397-449a-b4a3-350b98d570e5")
+		(uuid "6e286bb4-8f9a-4adc-a7ce-be9a25417c56")
 	)
 	(wire
 		(pts
-			(xy 110.49 109.22) (xy 101.6 109.22)
+			(xy 88.9 101.6) (xy 88.9 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6bd02c20-862d-4c21-9f94-56238d4f1c43")
+		(uuid "70e3e3f3-591d-4782-98de-0da6dab4b1a1")
 	)
 	(wire
 		(pts
-			(xy 129.54 111.76) (xy 129.54 99.06)
+			(xy 120.65 101.6) (xy 120.65 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ac7569ea-93e3-4a54-a0a0-426ef5ba7a2b")
+		(uuid "78925c40-d85c-465d-bc96-1686c060074f")
 	)
 	(wire
 		(pts
-			(xy 129.54 99.06) (xy 106.68 99.06)
+			(xy 120.65 88.9) (xy 91.44 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b30b7a08-f8c6-47d1-b8ce-8a0f79fb20ea")
+		(uuid "7e2055cb-5db6-49a9-a1db-8b3434817c59")
 	)
 	(wire
 		(pts
-			(xy 120.65 111.76) (xy 129.54 111.76)
+			(xy 113.03 101.6) (xy 120.65 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e7d43ed6-454b-4664-a1b6-70457be17f49")
+		(uuid "808e9284-bc28-4a41-870c-a2aedf346633")
 	)
 	(wire
 		(pts
-			(xy 83.82 109.22) (xy 83.82 99.06)
+			(xy 64.77 99.06) (xy 57.15 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fd174657-e1d0-403d-83dd-5ec4adc66189")
+		(uuid "d201aadd-354b-470d-8752-153d3f8796fe")
+	)
+	(wire
+		(pts
+			(xy 86.36 92.71) (xy 86.36 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3ae6af6-34eb-42c5-aff5-ad7c62a137bd")
+	)
+	(wire
+		(pts
+			(xy 74.93 101.6) (xy 88.9 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecdd72a6-c30d-42fc-8ade-75289a6e91b1")
 	)
 	(symbol
-		(lib_id "Switch:SW_SPDT")
-		(at 115.57 109.22 0)
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 88.9 83.82 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -528,112 +518,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "81879a07-4062-43e2-a888-a1f50c5aa5c4")
-		(property "Reference" "SW2"
-			(at 115.57 100.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_SPDT"
-			(at 115.57 102.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_THT:SW_XKB_DM1-16UP-1"
-			(at 115.57 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 115.57 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Switch, single pole double throw"
-			(at 115.57 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "59340bde-3f40-4d94-8d3a-8ad62c1c2051")
-		)
-		(pin "3"
-			(uuid "749e5909-5ed5-4104-b3d5-8d79f2b76588")
-		)
-		(pin "2"
-			(uuid "fc911504-32d3-4dd3-9b8e-bb9d8fe58044")
-		)
-		(instances
-			(project "03-1 Steering Pedals"
-				(path "/2d312b06-d586-43e7-bb8a-44444935287d"
-					(reference "SW2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x03_Socket")
-		(at 104.14 93.98 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9be28f97-3350-4fdd-978d-f213d56c2216")
+		(uuid "164867f8-2d30-4bb4-8550-8895848dccfb")
 		(property "Reference" "J1"
-			(at 104.14 88.9 90)
+			(at 93.98 82.5499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x03_Socket"
-			(at 104.14 91.44 90)
+		(property "Value" "Conn_01x03"
+			(at 93.98 85.0899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
-			(at 104.14 93.98 0)
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-AM_1x03_P2.50mm_Vertical"
+			(at 88.9 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -644,7 +553,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 93.98 0)
+			(at 88.9 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -654,8 +563,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 104.14 93.98 0)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 88.9 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -664,19 +573,19 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "1"
-			(uuid "c5871f52-8a73-4dc1-a1a3-98b068f3f623")
-		)
-		(pin "3"
-			(uuid "a808798a-5928-491d-966e-2ca4fd6224ec")
 		)
 		(pin "2"
-			(uuid "26f7318a-18fb-4189-ab22-62e90fe55514")
+			(uuid "a2fe49fb-0f22-44e5-8a0f-1dadd737ee55")
+		)
+		(pin "1"
+			(uuid "255fd1ce-8c90-429c-8dd8-112c8ebf15e4")
+		)
+		(pin "3"
+			(uuid "37c61f43-104a-4cbe-863e-08b268820fce")
 		)
 		(instances
 			(project "03-1 Steering Pedals"
-				(path "/2d312b06-d586-43e7-bb8a-44444935287d"
+				(path "/667c4fe2-2cef-4bae-90d3-ba855bc2acad"
 					(reference "J1")
 					(unit 1)
 				)
@@ -685,7 +594,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPDT")
-		(at 88.9 109.22 0)
+		(at 69.85 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -694,9 +603,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "af6a16ca-4ffc-4276-81ec-0703225eedc5")
+		(uuid "5fe600e8-8e48-447b-b1cc-16ebfc13e446")
 		(property "Reference" "SW1"
-			(at 88.9 100.33 0)
+			(at 69.85 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -706,7 +615,7 @@
 			)
 		)
 		(property "Value" "SW_SPDT"
-			(at 88.9 102.87 0)
+			(at 69.85 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -716,7 +625,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_XKB_DM1-16UP-1"
-			(at 88.9 109.22 0)
+			(at 69.85 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -727,7 +636,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 116.84 0)
+			(at 69.85 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -738,7 +647,7 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
-			(at 88.9 109.22 0)
+			(at 69.85 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -748,19 +657,102 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "110402d4-2730-46c7-9cd7-bd0749559692")
-		)
 		(pin "3"
-			(uuid "4b9b517f-12e3-46b9-ba16-80187ccb014a")
+			(uuid "1e284904-c135-4be5-a70e-255c49e65e0b")
+		)
+		(pin "1"
+			(uuid "bef8a4c7-4c0b-429e-88bd-b0b5e5f2bc7c")
 		)
 		(pin "2"
-			(uuid "1c36be25-a746-4041-99e6-9238df43209f")
+			(uuid "c46e6e47-2b02-439e-98e4-e1a7c223750c")
 		)
 		(instances
 			(project "03-1 Steering Pedals"
-				(path "/2d312b06-d586-43e7-bb8a-44444935287d"
+				(path "/667c4fe2-2cef-4bae-90d3-ba855bc2acad"
 					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_SPDT")
+		(at 107.95 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "860f6f33-95ec-4c6f-a9ac-0840a87fcded")
+		(property "Reference" "SW2"
+			(at 107.95 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPDT"
+			(at 107.95 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_XKB_DM1-16UP-1"
+			(at 107.95 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Switch, single pole double throw"
+			(at 107.95 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "7f155c54-c651-49ff-a66e-c9e291b9b8e5")
+		)
+		(pin "1"
+			(uuid "228817cd-31ce-4e4e-9ea2-6f651b4fe3fd")
+		)
+		(pin "2"
+			(uuid "736ca830-b5a1-4177-aef7-8c63420fadc2")
+		)
+		(instances
+			(project "03-1 Steering Pedals"
+				(path "/667c4fe2-2cef-4bae-90d3-ba855bc2acad"
+					(reference "SW2")
 					(unit 1)
 				)
 			)
