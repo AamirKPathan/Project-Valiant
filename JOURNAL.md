@@ -153,3 +153,29 @@ The steering PCB design and manufacturing file export are complete. The board is
 ### Next Steps
 - Begin mechanical CAD for the steering pedal assembly.
 - Design the throttle mechanism and its associated PCB.
+
+# PROJECT VALIANT – Steering Pedal Mechanical CAD
+
+**Date:** December 31, 2026  
+**Time Spent:** 1 hour 9 minutes  
+**Subsystem:** Driver Station – Steering Controls
+
+### Work Completed
+- Completed the mechanical CAD design for the steering pedal assembly.
+- Changed the original foot-operated steering concept to a finger-operated pedal design.
+- Redesigned the pedal arrangement to accommodate finger presses instead of foot pressure.
+- Adjusted the mechanical concept to work with the selected PCB-mounted microswitches.
+- Established the revised steering control mechanism for integration with the Driver Station.
+
+### Design Pivot
+The original design used two large foot-operated pedals with spring returns. After reconsidering the control layout, I pivoted to smaller finger-operated pedals. This changes the physical interaction while retaining the original steering inputs:
+- Left pedal: `A`
+- Right pedal: `D`
+
+### Outcome
+The steering pedal mechanical CAD is complete, with the revised finger-operated design replacing the original foot-operated concept.
+
+### Next Steps
+- Continue with the throttle lever mechanical CAD.
+- Design the throttle PCB.
+- Integrate the steering and throttle controls with the central RP2040 controller.
